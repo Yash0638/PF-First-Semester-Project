@@ -1,0 +1,4 @@
+1,Biryani,250.00,88
+2,Pepsi,70.00,500
+3,Mayo Fries,180.00,200
+4,Masala Fries,120.00,100
